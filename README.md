@@ -1,2 +1,2 @@
-# Kendi-Android-Os-ini-Yapma.-Termux-ile
-Bu bir türk yapımı termuxta yapılan mini custom rom olabilen ve os gibi davranabilen sistemdir. İsmi "CaganOs". Termuxta Çalışır, Eğer Telefon Veya Tablete ROM olarak Atılacaksa Cihaz ARM olmalıdır.
+çalıştırmanın yolları:
+termuxta cd komutu ile açtığınız zipin içindeki dosyalarının dizinine gidin. bash init veya ./init kodunu çalıştırdığınızda çalışır. bash yerine zshda olur. dosyaların içinde rc klasöründe zshrc ve bashrc kodları bulunmaktadır. bunlar ise termux girdiğiniz anda caganos'i başlatmak için giriş ekranı bulunur. bu arada zsh terminal için özel tema ekledik. zsh nasıl indirilir? dosyaların içinde requirements.txtte bulunuyor. bu sistem rom olarakda atılabilir ama 1.0da fazla bir özellik yok. o yüzden android'in içine termux indirip kullanabilirsiniz. "her cihaz açıldığında termux açılsın ve caganos açılsın" gibi yapılabilir.
